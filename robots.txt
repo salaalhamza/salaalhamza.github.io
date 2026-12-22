@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://salaalhamza.github.io/sitemap.xml

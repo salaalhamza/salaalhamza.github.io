@@ -204,4 +204,52 @@
       }
     });
   });
+
+  const inixioModal = document.querySelector("#inixio-modal");
+  const inixioOpen = document.querySelector("[data-inixio-open]");
+  const inixioDialog = inixioModal?.querySelector(".inixio-dialog");
+  let inixioLastFocus = null;
+
+  const getInixioFocusable = () =>
+    [...(inixioDialog?.querySelectorAll("a, button") || [])].filter((el) => !el.hasAttribute("disabled"));
+
+  const openInixio = () => {
+    if (!inixioModal) return;
+    inixioLastFocus = document.activeElement;
+    inixioModal.hidden = false;
+    document.body.classList.add("modal-open");
+    inixioModal.querySelector(".inixio-close")?.focus();
+  };
+
+  const closeInixio = () => {
+    if (!inixioModal || inixioModal.hidden) return;
+    inixioModal.hidden = true;
+    document.body.classList.remove("modal-open");
+    inixioLastFocus?.focus();
+  };
+
+  inixioOpen?.addEventListener("click", openInixio);
+  inixioModal?.querySelectorAll("[data-inixio-close]").forEach((el) => {
+    el.addEventListener("click", closeInixio);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (!inixioModal || inixioModal.hidden) return;
+    if (event.key === "Escape") {
+      closeInixio();
+      return;
+    }
+    if (event.key !== "Tab") return;
+    const items = getInixioFocusable();
+    if (!items.length) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
 })();

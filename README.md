@@ -5,7 +5,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Website-Visit%20Portfolio-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://salaalhamza.github.io)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salaalhamza007@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salaal__)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salaalhamzasultan)
 
 ---
 
@@ -140,8 +140,8 @@ I'm always open to connecting with students, educators, accounting professionals
 |:---|:---|
 | Portfolio | [salaalhamza.github.io](https://salaalhamza.github.io) |
 | Email | [salaalhamza007@gmail.com](mailto:salaalhamza007@gmail.com) |
-| Instagram | [@salaal__](https://www.instagram.com/salaal__) |
-| YouTube | [@salaalhamzakhan](https://www.youtube.com/@salaalhamzakhan) |
+| Instagram | [@salaalhamzasultan](https://www.instagram.com/salaalhamzasultan) |
+| YouTube | [@salaalhamzasultan](https://www.youtube.com/@salaalhamzasultan) |
 | WhatsApp | [Connect on WhatsApp](https://wa.me/923007866622) |
 
 ---
